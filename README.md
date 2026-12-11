@@ -26,7 +26,7 @@ npm run build      # packages/web/dist
 
 ## 배포 (Cloudflare)
 
-1. `wrangler.jsonc`의 `GITHUB_REPO`에 보정값을 받을 저장소(owner/repo)를 넣습니다.
+1. 보정값은 비공개 저장소 `HongGeunPark/dpeek-calibration`에 쌓입니다 (`wrangler.jsonc`의 `GITHUB_REPO`).
 2. GitHub에서 그 저장소만 고른 fine-grained 토큰(Contents: Read and write)을 만들고
    `npx wrangler secret put GITHUB_TOKEN` 으로 넣습니다. 토큰은 코드나 채팅에 붙여넣지 않습니다.
 3. `npm run build && npx wrangler deploy`

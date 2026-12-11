@@ -11,7 +11,7 @@
   },
   "vars": {
     // owner/repo where calibration reports are committed (set before deploying)
-    "GITHUB_REPO": "",
+    "GITHUB_REPO": "HongGeunPark/dpeek-calibration",
     "GITHUB_BRANCH": "main"
   }
   // GITHUB_TOKEN is a secret: `npx wrangler secret put GITHUB_TOKEN` (never commit it)
