@@ -1,0 +1,13 @@
+{
+  "Device.Width":       { "min": 200, "max": 1400, "label": "화면 너비", "unit": "dp" },
+  "Device.Height":      { "min": 200, "max": 2400, "label": "화면 높이", "unit": "dp" },
+  "StatusBar.Height":   { "min": 0,   "max": 60,   "label": "상태바 높이", "unit": "dp" },
+  "Grid.Spacing":       { "min": 0,   "max": 40,   "label": "Grid 간격", "unit": "dp" },
+  "StackLayout.Spacing":{ "min": 0,   "max": 40,   "label": "StackLayout 간격", "unit": "dp" },
+  "Label.FontSize":     { "min": 6,   "max": 40,   "label": "Label 글자 크기", "unit": "" },
+  "Entry.FontSize":     { "min": 6,   "max": 40,   "label": "Entry 글자 크기", "unit": "" },
+  "Entry.Height":       { "min": 20,  "max": 100,  "label": "Entry 높이", "unit": "dp" },
+  "Button.FontSize":    { "min": 6,   "max": 40,   "label": "Button 글자 크기", "unit": "" },
+  "Button.MinHeight":   { "min": 20,  "max": 100,  "label": "Button 높이", "unit": "dp" },
+  "Frame.Padding":      { "min": 0,   "max": 60,   "label": "Frame 안쪽 여백", "unit": "dp" }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "xf-android",
+  "name": "Xamarin.Forms 5 · Android",
+  "colorFormat": "ARGB",
+  "defaults": {
+    "StatusBar.Height":      { "v": 24, "src": "prototype" },
+    "NavBar.Height":         { "v": 56, "src": "prototype" },
+    "Grid.RowSpacing":       { "v": 6,  "src": "prototype" },
+    "Grid.ColumnSpacing":    { "v": 6,  "src": "prototype" },
+    "StackLayout.Spacing":   { "v": 6,  "src": "prototype" },
+    "Label.FontSize":        { "v": 14, "src": "prototype" },
+    "Entry.FontSize":        { "v": 18, "src": "prototype" },
+    "Entry.Height":          { "v": 45, "src": "prototype", "note": "height at Entry.FontSize; grows 1.17 per extra font unit" },
+    "Button.FontSize":       { "v": 14, "src": "prototype" },
+    "Button.MinHeight":      { "v": 48, "src": "prototype" },
+    "Button.TextTransform":  { "v": "Uppercase", "src": "prototype" },
+    "Frame.Padding":         { "v": 20, "src": "prototype" },
+    "Frame.CornerRadius":    { "v": 5,  "src": "prototype" }
+  },
+  "namedSize": { "Default": 14, "Micro": 10, "Small": 14, "Medium": 17, "Large": 22, "Body": 16, "Header": 96, "Title": 24, "Subtitle": 16, "Caption": 12 },
+  "rules": {
+    "gridFillBeatsRequest":     { "v": true, "src": "prototype" },
+    "autoTrackUsesRequest":     { "v": true, "src": "prototype" },
+    "implicitGridTrack":        { "v": "star", "src": "prototype" },
+    "entryUnderlineUnlessBg":   { "v": true, "src": "prototype" },
+    "emptyTextKeepsLineHeight": { "v": true, "src": "prototype" }
+  }
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dpeek — XAML 화면 미리보기</title>
+<meta name="description" content="Xamarin.Forms XAML 화면을 빌드 없이 PDA 크기로 미리 봅니다. 파일은 브라우저 밖으로 나가지 않습니다.">
+</head>
+<body>
+  <aside id="left">
+    <h1>dpeek<small>XAML 화면을 PDA 크기로 미리보기</small></h1>
+    <div class="conn">
+      <button id="connect" class="primary">폴더 연결</button>
+      <button id="sample">샘플 보기</button>
+    </div>
+    <input id="filter" placeholder="파일 검색…" autocomplete="off">
+    <div id="files"></div>
+  </aside>
+
+  <main id="center">
+    <div id="toolbar">
+      <label>기기 <select id="dev"></select></label>
+      <label class="wh">W <input type="number" id="dw" min="200" max="1400"></label>
+      <label class="wh">H <input type="number" id="dh" min="200" max="2400"></label>
+      <label><input type="checkbox" id="land"> 가로</label>
+      <label>배율 <select id="zoom">
+        <option value="0.75">75%</option><option value="1">100%</option><option value="1.25">125%</option>
+        <option value="1.5">150%</option><option value="2">200%</option></select></label>
+      <span class="sep"></span>
+      <label><input type="checkbox" id="sbar"> 상태바</label>
+      <label><input type="checkbox" id="nav"> 타이틀바</label>
+      <label><input type="checkbox" id="names"> 빈 라벨에 x:Name</label>
+      <label><input type="checkbox" id="binds"> 바인딩 이름</label>
+      <label><input type="checkbox" id="ghost"> 숨김 요소</label>
+      <label><input type="checkbox" id="bounds"> 영역 테두리</label>
+      <label>목록 샘플 <input type="number" id="rows" min="0" max="30"></label>
+      <span class="sep"></span>
+      <label><input type="checkbox" id="panel"> 오른쪽 패널</label>
+    </div>
+    <div id="stage"><div id="stageInner"></div></div>
+    <div id="status"><span id="live"></span><span id="stxt"></span></div>
+    <div id="foot">미리보기는 화면 구성을 돕기 위한 근사치예요. 실제 기기와 몇 dp 차이가 날 수 있어요. 다르면 보정 탭에서 맞춰 주세요.</div>
+  </main>
+
+  <aside id="right">
+    <div class="tabs">
+      <button data-tab="insp" class="on">요소 / 소스</button>
+      <button data-tab="calib">보정</button>
+    </div>
+    <div id="tab-insp" class="tab">
+      <div id="insp"></div>
+      <div id="src"></div>
+    </div>
+    <div id="tab-calib" class="tab" hidden>
+      <p class="note">실제 기기와 다르게 보이면 값을 맞춰 주세요. 바로 미리보기에 반영돼요.</p>
+      <div id="calib"></div>
+      <button id="calibReset">모두 기본값으로</button>
+      <p class="note notice">보정값은 더 자세한 화면을 보여주기 위해 수집합니다. 기기 이름과 바꾼 값만 보내고, XAML 내용·파일 이름·IP는 보내지 않아요.</p>
+    </div>
+  </aside>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

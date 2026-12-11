@@ -1,0 +1,606 @@
+{
+  "asOf": "2026-12-11",
+  "note": "px from maker/reseller specs (portrait). dp = px*160/density; density is a guess unless src=measured. Confirm with `adb shell wm size` and `adb shell wm density`.",
+  "devices": [
+    {
+      "id": "po-pm351",
+      "brand": "Point Mobile",
+      "model": "PM351",
+      "inch": 4.0,
+      "px": {
+        "w": 480,
+        "h": 800
+      },
+      "density": {
+        "v": 240,
+        "src": "prototype"
+      },
+      "dp": {
+        "w": 320,
+        "h": 533,
+        "src": "prototype"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://www.biastechnology.com/?p=9966",
+        "note": "prototype: 320x533dp"
+      }
+    },
+    {
+      "id": "po-pm451",
+      "brand": "Point Mobile",
+      "model": "PM451",
+      "inch": 4.3,
+      "px": {
+        "w": 480,
+        "h": 800
+      },
+      "density": {
+        "v": 240,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 320,
+        "h": 533,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://pulse.soti.net/uploads/marketplace/1803/PM451_DS10_EN.pdf",
+        "note": ""
+      }
+    },
+    {
+      "id": "po-pm30",
+      "brand": "Point Mobile",
+      "model": "PM30",
+      "inch": 4.7,
+      "px": {
+        "w": 720,
+        "h": 1280
+      },
+      "density": {
+        "v": 320,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 360,
+        "h": 640,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://pulse.soti.net/uploads/marketplace/1833/PM30_DS06_DE.pdf",
+        "note": ""
+      }
+    },
+    {
+      "id": "po-pm67",
+      "brand": "Point Mobile",
+      "model": "PM67",
+      "inch": 4.7,
+      "px": {
+        "w": 720,
+        "h": 1280
+      },
+      "density": {
+        "v": 320,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 360,
+        "h": 640,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://www.cleverence.com/hardware/pm67/",
+        "note": "reseller page, confirm with maker"
+      }
+    },
+    {
+      "id": "po-pm80",
+      "brand": "Point Mobile",
+      "model": "PM80",
+      "inch": 5.0,
+      "px": {
+        "w": 720,
+        "h": 1280
+      },
+      "density": {
+        "v": 320,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 360,
+        "h": 640,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://pulse.soti.net/marketplace/uploads/1465/PM80P_DS11_EN.pdf",
+        "note": ""
+      }
+    },
+    {
+      "id": "po-pm90",
+      "brand": "Point Mobile",
+      "model": "PM90",
+      "inch": 5.0,
+      "px": {
+        "w": 720,
+        "h": 1280
+      },
+      "density": {
+        "v": 320,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 360,
+        "h": 640,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://pulse.soti.net/uploads/marketplace/1745/PM90_DS09_EN.pdf",
+        "note": ""
+      }
+    },
+    {
+      "id": "po-pm85",
+      "brand": "Point Mobile",
+      "model": "PM85",
+      "inch": 5.0,
+      "px": {
+        "w": 1080,
+        "h": 1920
+      },
+      "density": {
+        "v": 480,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 360,
+        "h": 640,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://pulse.soti.net/uploads/marketplace/1684/PM85_DS15_EN.pdf",
+        "note": ""
+      }
+    },
+    {
+      "id": "po-pm86",
+      "brand": "Point Mobile",
+      "model": "PM86",
+      "inch": 5.0,
+      "px": {
+        "w": 1080,
+        "h": 1920
+      },
+      "density": {
+        "v": 480,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 360,
+        "h": 640,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://assets.interid.ru/uploaded/9d/48/cd/1d74db58.pdf",
+        "note": "maker datasheet; a reseller lists 6in 1080x2160"
+      }
+    },
+    {
+      "id": "po-pm75",
+      "brand": "Point Mobile",
+      "model": "PM75",
+      "inch": 5.45,
+      "px": {
+        "w": 720,
+        "h": 1440
+      },
+      "density": {
+        "v": 320,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 360,
+        "h": 720,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://www.cleverence.com/hardware/pm75/",
+        "note": "reseller page, confirm with maker"
+      }
+    },
+    {
+      "id": "ze-mc3300x",
+      "brand": "Zebra",
+      "model": "MC3300x",
+      "inch": 4.0,
+      "px": {
+        "w": 480,
+        "h": 800
+      },
+      "density": {
+        "v": 240,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 320,
+        "h": 533,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://www.zebra.com/us/en/products/mobile-computers/handheld/mc3300/mc3300x.html",
+        "note": ""
+      }
+    },
+    {
+      "id": "ze-mc3400",
+      "brand": "Zebra",
+      "model": "MC3400",
+      "inch": 4.0,
+      "px": {
+        "w": 480,
+        "h": 800
+      },
+      "density": {
+        "v": 240,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 320,
+        "h": 533,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://www.zebra.com/us/en/products/mobile-computers/handheld/mc3400-series/mc3400.html",
+        "note": ""
+      }
+    },
+    {
+      "id": "ze-mc9300",
+      "brand": "Zebra",
+      "model": "MC9300",
+      "inch": 4.3,
+      "px": {
+        "w": 480,
+        "h": 800
+      },
+      "density": {
+        "v": 240,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 320,
+        "h": 533,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://prodc-www.zebra.com/gb/en/products/spec-sheets/mobile-computers/handheld/mc9300.html",
+        "note": "WVGA"
+      }
+    },
+    {
+      "id": "ze-mc9400",
+      "brand": "Zebra",
+      "model": "MC9400",
+      "inch": 4.3,
+      "px": {
+        "w": 480,
+        "h": 800
+      },
+      "density": {
+        "v": 240,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 320,
+        "h": 533,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://www.zebra.com/gb/en/products/mobile-computers/handheld/mc9400-series/mc9400.html",
+        "note": ""
+      }
+    },
+    {
+      "id": "ze-tc72",
+      "brand": "Zebra",
+      "model": "TC72/TC77",
+      "inch": 4.7,
+      "px": {
+        "w": 720,
+        "h": 1280
+      },
+      "density": {
+        "v": 320,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 360,
+        "h": 640,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://www.zebra.com/gb/en/products/mobile-computers/handheld/tc7x-series/tc72.html",
+        "note": ""
+      }
+    },
+    {
+      "id": "ze-tc21",
+      "brand": "Zebra",
+      "model": "TC21/TC26",
+      "inch": 5.0,
+      "px": {
+        "w": 720,
+        "h": 1280
+      },
+      "density": {
+        "v": 320,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 360,
+        "h": 640,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://www.zebra.com/content/dam/zebra_dam/en/infographic/healthcare-infographic-mobile-computing-portfolio-en-us.pdf",
+        "note": ""
+      }
+    },
+    {
+      "id": "ze-tc52",
+      "brand": "Zebra",
+      "model": "TC52/TC57",
+      "inch": 5.0,
+      "px": {
+        "w": 720,
+        "h": 1280
+      },
+      "density": {
+        "v": 320,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 360,
+        "h": 640,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://reach.bluestarinc.com/hubfs/Touch%20Computer%20Comparison%20Guide.pdf?hsLang=en",
+        "note": "source says 5in HD only; px assumed"
+      }
+    },
+    {
+      "id": "ze-ec50",
+      "brand": "Zebra",
+      "model": "EC50/EC55",
+      "inch": 5.0,
+      "px": {
+        "w": 720,
+        "h": 1280
+      },
+      "density": {
+        "v": 320,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 360,
+        "h": 640,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://reach.bluestarinc.com/hubfs/Touch%20Computer%20Comparison%20Guide.pdf?hsLang=en",
+        "note": "source says 5in HD only; px assumed"
+      }
+    },
+    {
+      "id": "ze-tc52x",
+      "brand": "Zebra",
+      "model": "TC52x/TC52ax",
+      "inch": 5.0,
+      "px": {
+        "w": 1080,
+        "h": 1920
+      },
+      "density": {
+        "v": 480,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 360,
+        "h": 640,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://www.zebra.com/content/dam/zebra_dam/en/infographic/healthcare-infographic-mobile-computing-portfolio-en-us.pdf",
+        "note": ""
+      }
+    },
+    {
+      "id": "ze-tc22-480dpi",
+      "brand": "Zebra",
+      "model": "TC22/TC27",
+      "inch": 6.0,
+      "px": {
+        "w": 1080,
+        "h": 2160
+      },
+      "density": {
+        "v": 480,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 360,
+        "h": 720,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://reach.bluestarinc.com/hubfs/Touch%20Computer%20Comparison%20Guide.pdf?hsLang=en",
+        "note": "source says 6in FHD+ only"
+      }
+    },
+    {
+      "id": "ze-tc22-420dpi",
+      "brand": "Zebra",
+      "model": "TC22/TC27",
+      "inch": 6.0,
+      "px": {
+        "w": 1080,
+        "h": 2160
+      },
+      "density": {
+        "v": 420,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 411,
+        "h": 822,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://reach.bluestarinc.com/hubfs/Touch%20Computer%20Comparison%20Guide.pdf?hsLang=en",
+        "note": "source says 6in FHD+ only"
+      }
+    },
+    {
+      "id": "ze-tc53-480dpi",
+      "brand": "Zebra",
+      "model": "TC53/TC58",
+      "inch": 6.0,
+      "px": {
+        "w": 1080,
+        "h": 2160
+      },
+      "density": {
+        "v": 480,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 360,
+        "h": 720,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://www.zebra.com/content/dam/zebra_dam/it/spec-sheets/tc53-tc58-spec-sheet-it-it.pdf",
+        "note": ""
+      }
+    },
+    {
+      "id": "ze-tc53-420dpi",
+      "brand": "Zebra",
+      "model": "TC53/TC58",
+      "inch": 6.0,
+      "px": {
+        "w": 1080,
+        "h": 2160
+      },
+      "density": {
+        "v": 420,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 411,
+        "h": 822,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://www.zebra.com/content/dam/zebra_dam/it/spec-sheets/tc53-tc58-spec-sheet-it-it.pdf",
+        "note": ""
+      }
+    },
+    {
+      "id": "ze-tc73-480dpi",
+      "brand": "Zebra",
+      "model": "TC73/TC78",
+      "inch": 6.0,
+      "px": {
+        "w": 1080,
+        "h": 2160
+      },
+      "density": {
+        "v": 480,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 360,
+        "h": 720,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://www.zebra.com/us/en/products/mobile-computers/handheld/tc7x-series/tc72.html",
+        "note": ""
+      }
+    },
+    {
+      "id": "ze-tc73-420dpi",
+      "brand": "Zebra",
+      "model": "TC73/TC78",
+      "inch": 6.0,
+      "px": {
+        "w": 1080,
+        "h": 2160
+      },
+      "density": {
+        "v": 420,
+        "src": "guess"
+      },
+      "dp": {
+        "w": 411,
+        "h": 822,
+        "src": "guess"
+      },
+      "navBar": null,
+      "spec": {
+        "src": "doc",
+        "url": "https://www.zebra.com/us/en/products/mobile-computers/handheld/tc7x-series/tc72.html",
+        "note": ""
+      }
+    }
+  ]
+}

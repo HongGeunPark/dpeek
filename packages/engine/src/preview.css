@@ -1,0 +1,37 @@
+/* Styles for the drawn XAML. Sizes are dp (1 dp = 1 CSS px); the app scales the whole device with transform. */
+.screen { background: #fff; overflow: hidden; position: relative; display: flex; flex-direction: column; }
+.ctlhost { background: #fff; outline: 1px dashed #9ca3af; }
+.sbar { flex: 0 0 auto; background: #1b1b1b; color: #fff; font: 12px Roboto, sans-serif; display: flex; align-items: center; justify-content: flex-end; padding: 0 8px; gap: 6px; }
+.nbar { flex: 0 0 auto; background: #2196F3; color: #fff; font: 500 20px Roboto, "Noto Sans KR", sans-serif; display: flex; align-items: center; padding: 0 16px; box-shadow: 0 2px 4px rgba(0,0,0,.25); z-index: 1; }
+.page { flex: 1; min-height: 0; position: relative; overflow: hidden; }
+
+.screen, .ctlhost { font-family: Roboto, "Noto Sans KR", sans-serif; line-height: 1.2; color: #000; }
+.screen *, .ctlhost * { box-sizing: border-box; }
+.x-grid { display: grid; justify-content: start; align-content: start; }
+.x-grid > *, .x-single > * { min-width: 0; min-height: 0; }
+.x-single { display: grid; grid-template: minmax(0,1fr) / minmax(0,1fr); }
+.x-label { display: flex; color: #757575; }
+.x-label > span { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
+.x-label.trunc > span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.x-label.nowrap > span { white-space: nowrap; overflow: hidden; }
+.x-input { display: flex; align-items: center; padding: 0 4px; color: rgba(0,0,0,.87); overflow: hidden; }
+.x-input.ul { border-bottom: 1px solid #8a8a8a; }
+.x-input > span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.x-input .hint { color: rgba(0,0,0,.38); }
+.x-editor { align-items: flex-start; padding: 8px 4px; }
+.x-editor > span { white-space: pre-wrap; }
+.x-button { display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 8px; font-weight: 500;
+            background: #d6d7d7; border-radius: 2px; box-shadow: 0 1px 2px rgba(0,0,0,.3); overflow: hidden; }
+.x-frame { box-shadow: 0 1px 4px rgba(0,0,0,.3); }
+.x-stack, .x-scroll { display: flex; }
+.x-list { display: flex; flex-direction: column; overflow-y: auto; }
+.x-scroll::-webkit-scrollbar, .x-list::-webkit-scrollbar { width: 4px; height: 4px; }
+.x-scroll::-webkit-scrollbar-thumb, .x-list::-webkit-scrollbar-thumb { background: rgba(0,0,0,.35); }
+.x-img { background: repeating-linear-gradient(45deg,#eef0f3 0 6px,#e2e5ea 6px 12px); color: #6b7280; font-size: 10px; display: flex; align-items: center; justify-content: center; overflow: hidden; text-align: center; }
+.x-unknown { outline: 1px dashed #f59e0b; color: #b45309; font-size: 11px; padding: 2px; }
+.ph { opacity: .45; font-style: italic; }
+.ghost { opacity: .35; outline: 1px dashed #dc2626 !important; }
+.disabled.x-input > span, .disabled.x-button { opacity: .55; }
+.bounds .xe { outline: 1px dashed rgba(220,38,38,.45); outline-offset: -1px; }
+.xe.hov { outline: 2px solid rgba(37,99,235,.7) !important; outline-offset: -2px; }
+.xe.sel { outline: 2px solid #f97316 !important; outline-offset: -2px; }
