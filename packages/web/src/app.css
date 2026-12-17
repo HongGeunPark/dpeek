@@ -61,7 +61,8 @@ button.primary:hover { background:#1d4ed8; }
 .ln { display:flex; cursor:pointer; }
 .ln:hover { background:#f5f7fb; }
 .ln .n { width:42px; flex:0 0 42px; text-align:right; padding-right:8px; color:#9ca3af; user-select:none; }
-.ln.hl { background:#fff3c4; }
+.ln.hl { background:#ffd966; }
+.ln.hl-in { background:#fff8db; }
 .ln .t { padding-right:12px; }
 .tk-c { color:#16a34a; } .tk-t { color:#1d4ed8; } .tk-a { color:#b45309; } .tk-v { color:#be123c; }
 

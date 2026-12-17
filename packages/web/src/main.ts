@@ -123,7 +123,8 @@ function select(t: HTMLElement | null, scroll: boolean) {
   S.selKey = m ? { file: m.file, line: m.line } : null;
   t?.classList.add('sel');
   showInspector(t);
-  highlightLine(m && m.file === S.file ? m.line : null, scroll);
+  const pf = m && m.file === S.file ? project.get(m.file) : undefined;
+  highlightLine(pf ? m!.line : null, scroll, pf?.ranges.get(m!.x));
 }
 function showInspector(t: HTMLElement | null) {
   const box = $('insp');
@@ -180,12 +181,21 @@ function renderSource(pf: ParsedFile | undefined) {
   });
   box.replaceChildren(frag);
 }
-function highlightLine(n: number | null, scroll: boolean) {
+/** Start and end tags in strong yellow; everything between them in a lighter shade. */
+function highlightLine(n: number | null, scroll: boolean, range?: { s: number; se: number; es: number; e: number }) {
   const box = $('src');
-  box.querySelectorAll('.ln.hl').forEach(e => e.classList.remove('hl'));
+  box.querySelectorAll('.ln.hl, .ln.hl-in').forEach(e => e.classList.remove('hl', 'hl-in'));
   if (!n) return;
-  const ln = box.querySelector<HTMLElement>(`.ln[data-n="${n}"]`);
-  if (ln) { ln.classList.add('hl'); if (scroll) ln.scrollIntoView({ block: 'center' }); }
+  const r = range && range.s === n ? range : { s: n, se: n, es: n, e: n };
+  let first: HTMLElement | null = null;
+  for (let k = r.s; k <= r.e; k++) {
+    const ln = box.querySelector<HTMLElement>(`.ln[data-n="${k}"]`);
+    if (!ln) continue;
+    const strong = k <= r.se || k >= r.es;
+    ln.classList.add(strong ? 'hl' : 'hl-in');
+    first ??= ln;
+  }
+  if (first && scroll) first.scrollIntoView({ block: 'center' });
 }
 $('src').addEventListener('click', e => {
   const ln = (e.target as HTMLElement).closest<HTMLElement>('.ln'); if (!ln || !renderer) return;

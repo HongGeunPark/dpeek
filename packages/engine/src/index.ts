@@ -1,4 +1,4 @@
-export { parseXaml, startTagLines, type ParsedFile } from './parse';
+export { parseXaml, startTagLines, tagRanges, type ParsedFile, type TagRange } from './parse';
 export { Project, type SourceFile } from './project';
 export { Profile, PROFILES, DEVICES, type Device, type ProfileFile, type Src } from './profile';
 export { Renderer, renderPage, DEFAULT_OPTIONS, type RenderOptions, type Meta, type PageResult } from './render';

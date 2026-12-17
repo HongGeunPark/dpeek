@@ -34,6 +34,15 @@ describe('parse', () => {
     const [a, b, c] = Array.from(pf.doc.getElementsByTagName('*'));
     expect([pf.lines.get(a), pf.lines.get(b), pf.lines.get(c)]).toEqual([1, 3, 5]);
   });
+  it('knows where each element ends', () => {
+    const src = '<A>\n  <B\n    c="1"/>\n  <C>\n    <D/>\n  </C>\n</A>';
+    const pf = parseXaml('t.xaml', src);
+    const [a, b, c, d] = Array.from(pf.doc.getElementsByTagName('*'));
+    expect(pf.ranges.get(a)).toEqual({ s: 1, se: 1, es: 7, e: 7 });
+    expect(pf.ranges.get(b)).toEqual({ s: 2, se: 3, es: 2, e: 3 });
+    expect(pf.ranges.get(c)).toEqual({ s: 4, se: 4, es: 6, e: 6 });
+    expect(pf.ranges.get(d)).toEqual({ s: 5, se: 5, es: 5, e: 5 });
+  });
   it('reports XML errors instead of throwing', () => {
     expect(parseXaml('bad.xaml', '<A><B></A>').err).toBeTruthy();
   });
