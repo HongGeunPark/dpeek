@@ -14,6 +14,7 @@ button.primary:hover { background:#1d4ed8; }
 #left h1 small { display:block; font-weight:normal; color:var(--muted); font-size:11px; margin-top:2px; }
 .conn { display:flex; gap:6px; padding:0 10px 8px; }
 .conn button { flex:1; }
+.connnote { margin:0 10px 8px; color:var(--muted); font-size:11px; line-height:1.45; }
 #filter { margin:0 10px 8px; padding:6px 8px; border:1px solid var(--line); border-radius:6px; font:inherit; }
 #files { overflow:auto; flex:1; padding-bottom:12px; }
 .grp { padding:8px 12px 3px; color:var(--muted); font-size:11px; word-break:break-all; }
@@ -76,3 +77,7 @@ button.primary:hover { background:#1d4ed8; }
 .crow.changed .rs { visibility:visible; }
 .chead { font-size:11px; color:var(--muted); margin:10px 0 2px; }
 #calibReset { margin-top:10px; }
+#connbar { display:flex; align-items:center; gap:6px; margin:0 10px 8px; padding:6px 8px; background:#ecfdf5; border:1px solid #bbf7d0; border-radius:6px; font-size:12px; }
+#connbar[hidden] { display:none; }
+#connname { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:#166534; }
+#disconnect { padding:2px 8px; font-size:12px; }

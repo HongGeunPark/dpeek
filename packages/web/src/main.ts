@@ -97,7 +97,7 @@ function welcome() {
   if (!canPickFolder())
     message('지금 브라우저는 폴더 연결을 지원하지 않아요.\nPC의 Chrome이나 Edge에서 열어 주세요.\n샘플 화면은 여기서도 볼 수 있어요.', '', 'dpeek', true);
   else
-    message('Xamarin.Forms 프로젝트 폴더를 연결하면 .xaml 화면을 PDA 크기로 바로 보여줘요.\n저장할 때마다 자동으로 다시 그려요.\n\n파일은 이 컴퓨터의 브라우저 안에서만 읽고, 어디에도 올리지 않아요.\n페이지를 닫으면 연결도 끝나요.', '', 'XAML 화면을 빌드 없이 미리보기', true);
+    message('Xamarin.Forms 프로젝트 폴더를 연결하면 .xaml 화면을 PDA 크기로 바로 보여줘요.\n저장할 때마다 자동으로 다시 그려요.\n\n파일은 이 컴퓨터의 브라우저 안에서만 읽고, 어디에도 올리지 않아요.\n연결할 때 Chrome이 \'사본을 만들 수 있다\'고 안내하는데, 화면을 그리려고 읽는다는 뜻이에요. 따로 저장하지 않아요.\n페이지를 닫으면 연결도 끝나요.', '', 'XAML 화면을 빌드 없이 미리보기', true);
 }
 
 // ── inspector ──
@@ -240,12 +240,27 @@ async function connect() {
     if (!files.length) { project.load([]); renderFiles(); message(`${dir!.name} 폴더에서 .xaml 파일을 찾지 못했어요.\n(bin, obj, packages 폴더는 건너뛰어요)`); setStatus(); return; }
     loadFiles(files);
   }, () => { $('live').className = 'err'; setStatus('폴더를 읽을 수 없어요. 다시 연결해 주세요.'); });
+  updateConnBar();
   try { await watch.start(); } catch (e) { message('폴더를 읽을 수 없어요: ' + (e as Error).message, 'err'); }
+}
+function updateConnBar() {
+  const on = S.source === 'folder' && !!watch;
+  $('connbar').hidden = !on;
+  if (on) $('connname').textContent = '📁 ' + watch!.name + ' 연결됨';
+}
+/** Drop the folder handle and every file read from it. The page keeps nothing afterwards. */
+function disconnect() {
+  watch?.stop(); watch = null;
+  project.load([]);
+  S.source = 'none'; S.file = null; S.selKey = null; S.sel = null;
+  $('live').className = '';
+  renderFiles(); updateConnBar(); draw(); setStatus('폴더 연결을 끊었어요. 읽어온 파일도 모두 지웠어요.');
 }
 function openSamples() {
   watch?.stop(); watch = null;
   S.source = 'sample'; S.file = null; S.selKey = null;
   $('live').className = '';
+  updateConnBar();
   loadFiles(sampleFiles(), SAMPLE_FIRST);
 }
 
@@ -337,6 +352,7 @@ function initToolbar() {
   $('filter').oninput = renderFiles;
   $('connect').onclick = connect;
   $('sample').onclick = openSamples;
+  $('disconnect').onclick = disconnect;
   if (!canPickFolder()) { $<HTMLButtonElement>('connect').disabled = true; $('connect').title = 'Chrome 또는 Edge(PC)에서 쓸 수 있어요'; }
   document.addEventListener('keydown', e => { if (e.key === 'Escape') select(null, false); });
   for (const b of document.querySelectorAll<HTMLButtonElement>('.tabs button')) b.onclick = () => {
